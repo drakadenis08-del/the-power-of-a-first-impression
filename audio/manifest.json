@@ -1,1 +1,18 @@
-{"files": []}
+{
+  "files": [
+    "music",
+    "sfx_01-02_glass",
+    "sfx_02-03_focus",
+    "sfx_03-04_object",
+    "sfx_04-05_liquid",
+    "sfx_05-06_stone",
+    "sfx_06-07_whoosh",
+    "sfx_07-08_light",
+    "sfx_08-09_portal",
+    "sfx_09-10_silk",
+    "sfx_10-11_fabric",
+    "sfx_11-12_water_sand",
+    "sfx_12-01_impact",
+    "sfx_intro"
+  ]
+}
